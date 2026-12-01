@@ -41,4 +41,3 @@ for name in messy_names:
     print(name.strip().lower())
 
 print(f"#{video_game_sales[0][RANK]} Best Seller: {video_game_sales[0][NAME]} ({video_game_sales[0][YEAR]}) - ${video_game_sales[0][GLOBAL_SALES]}M global sales")
-
