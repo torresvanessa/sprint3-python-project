@@ -47,5 +47,5 @@ avg_global_sales = total_sales / total_games
 print(avg_global_sales)
 
 top_game_share = (video_game_sales[0][GLOBAL_SALES] / total_sales) * 100 
-print(top_game_share) 
+print(top_game_share)
 
